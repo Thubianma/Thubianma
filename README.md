@@ -6,7 +6,7 @@ Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and 
 
 🎓 **Bachelor of Engineering in Information Systems Engineering** @ Soka University, Japan
 
-(**Research Fellow** @Kyoto University)
+🔬 **Research Fellow** @Kyoto University, Japan
 
 🔬 Research interests: Multimodal LLMs, BLIP-2, Explainable AI, and AI for Manufacturing.
 
