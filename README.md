@@ -14,4 +14,5 @@ Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and 
 
 ## 🏆 Awards & Publications
   ・*The 2nd Industrial Engineering (IE) Academic Forum (2026) — **Best Poster Award** (Tsinghua University, China) 
+  
   ・*55th St.Gallen Symposium (2026) — **Top 200 Leaders of Tomorrow** (St.Gallen University, Switzerland)
