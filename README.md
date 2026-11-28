@@ -15,6 +15,6 @@ Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and 
 ## 🏆 Awards & Publications
   ・The 2nd Industrial Engineering Academic Forum (2026) - **Best Poster Award** (Tsinghua University, China) 
   
-  ・55th St. Gallen Symposium's Global Essay Competition (2026) — **Top 100 Leader of Tomorrow** (University of St. Gallen, Switzerland)
+  ・55th St. Gallen Symposium's Global Essay Competition (2026) - **Top 100 Leader of Tomorrow** (University of St. Gallen, Switzerland)
   
-  ・ELCAS Research Fellowship (2017) — **Research Fellow** (Kyoto University, Japan)
+  ・ELCAS Research Fellowship (2017) - **Research Fellow** (Kyoto University, Japan)
