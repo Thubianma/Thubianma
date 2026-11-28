@@ -18,4 +18,4 @@ Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and 
   ・55th St. Gallen Symposium's Global Essay Competition (2026) — **Leader of Tomorrow** (University of St. Gallen, Switzerland)
 Top 100 Essay: "Bridging the Age Divide: Reimagining Loneliness in a Super-Aged World through AI and Human Connection"
 
-  ・ELCAS Research Fellowship (2017) — ** Research Fellow** (Kyoto University, Japan)
+  ・ELCAS Research Fellowship (2017) — **Research Fellow** (Kyoto University, Japan)
