@@ -3,6 +3,7 @@
 Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and the intersection of **AI & Manufacturing**.
 
 🎓 **Master of Engineering Management** @ Tsinghua University, China
+ - Best Poster Award,
 
 🎓 **Bachelor of Engineering in Information Systems Engineering** @ Soka University, Japan
 
@@ -11,3 +12,7 @@ Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and 
 🔬 Research interests: Multimodal LLMs, BLIP-2, Explainable AI, and AI for Manufacturing.
 
 🌐 [Tsinghua SAIL Lab](https://thu-sail-lab.github.io/home/)
+
+## 🏆 Awards & Publications
+- **[研究タイトル（英語または日本語）](リポジトリURL)**  
+  *The 2nd Industrial Engineering (IE) Academic Forum (2026)* — **Best Poster Award**  
