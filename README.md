@@ -2,11 +2,11 @@
 
 Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and the intersection of **AI & Manufacturing**.
 
-🎓 **Master of Engineering Management** @ Tsinghua University
+🎓 **Master of Engineering Management** @ Tsinghua University, China
 
-🎓 **Bachelor of Engineering in Information Systems Engineering** @ Soka University
+🎓 **Bachelor of Engineering in Information Systems Engineering** @ Soka University, Japan
 
-🎓 **Research Fellow** @Kyoto University
+(**Research Fellow** @Kyoto University)
 
 🔬 Research interests: Multimodal LLMs, BLIP-2, Explainable AI, and AI for Manufacturing.
 
