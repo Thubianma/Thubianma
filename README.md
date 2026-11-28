@@ -13,5 +13,5 @@ Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and 
 🌐 [Tsinghua SAIL Lab](https://thu-sail-lab.github.io/home/)
 
 ## 🏆 Awards & Publications
-  ・*The 2nd Industrial Engineering (IE) Academic Forum (2026)* — **Best Poster Award**  
-  ・*55th St. Gallen Symposium (2026)* — **Top 200 Leaders of Tomorrow**
+  ・*The 2nd Industrial Engineering (IE) Academic Forum (2026), Tsinghua University, China * — **Best Poster Award**  
+  ・*55th St.Gallen Symposium (2026), St.Gallen University, switzerland * — **Top 200 Leaders of Tomorrow**
