@@ -2,7 +2,7 @@
 
 Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and the intersection of **AI & Manufacturing**.
 
-## 🏆 Academics & Research
+## Academics & Research
 
 🎓 **Master of Engineering Management** @ Tsinghua University, China
 
