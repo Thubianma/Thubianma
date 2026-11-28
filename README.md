@@ -1,8 +1,5 @@
 ## Hi, I'm Takaya Inoue 👋
 
-<!--
-
-
 Passionate about **Multimodal Large Language Models (MLLMs)**, AI research, and the intersection of **AI & Manufacturing**.
 
 🎓 **Master of Engineering Management** @ Tsinghua University
